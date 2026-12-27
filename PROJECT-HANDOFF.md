@@ -1,0 +1,57 @@
+# UK HEALTHCARE INDIA PRIVATE LIMITED — Website Handoff
+
+Updated: 28 December 2026
+
+## Official business details
+- Brand/legal display name: UK HEALTHCARE INDIA PRIVATE LIMITED
+- Official website: https://ukhealthcareindiapvtltd.netlify.app/
+- Official email: ukhealthcareindia24@gmail.com
+- WhatsApp: +91 85019 07897
+- Service areas: Hyderabad, Chennai, Mumbai, Pune, Bengaluru, Delhi and Goa
+- Service model: online appointment enquiries and patient-requested home visits only, subject to suitability, practitioner availability and advance confirmation
+- Do not describe the business as operating a physical clinic, hospital, consultation centre or walk-in facility.
+
+## Owner-approved founder portraits
+- Homepage hero: owner's BLUE-BLAZER original portrait.
+- Founder column: a separate original BROWN-BLAZER portrait.
+- Keep these as two different image files. Never swap, duplicate or reuse one portrait for both positions.
+- Preserve the owner's natural face and appearance.
+
+## Exact service order and image mapping
+1. General Medicine — owner's white-apron portrait.
+2. Psychology & Counselling — owner's portrait + red-outfit female doctor.
+3. Student & Family Support — owner's portrait + pink-outfit doctor.
+4. Hair & Skin Care — grey-outfit doctor.
+5. Weight Management — purple-outfit doctor.
+6. Sexual Health & Wellness — distinct young North Indian male/female doctor pair.
+7. Home Healthcare Visits — separate male/female doctor pair, different from section 6.
+8. Preventive Healthcare — its own female doctor portrait.
+9. Teleconsultation — its own female doctor portrait, different from section 8.
+
+No swapping, reordering, collages, or unintended photo reuse. Use separate individual image files. AI-generated clinician portraits are illustrative only and must not be represented as actual employees, clinical staff or testimonials.
+
+## Repository and deployment
+- Repository: https://github.com/drudayempire2-svg/ukhealthcareindia-website
+- Working branch: fix/founder-photo-2026-12-28
+- Draft PR: https://github.com/drudayempire2-svg/ukhealthcareindia-website/pull/2
+- Netlify project: ukhealthcareindia-website
+- Netlify Agent credits shown by owner on 28 Dec 2026: 3 remaining. Avoid spending these credits.
+- Current draft PR is open, marked Draft, and unmerged.
+- Production must remain unchanged until the owner gives explicit final approval.
+
+## Current source files
+- index.html — current website markup and content; requires final portrait asset corrections and visual QA.
+- netlify.toml — Netlify build/deploy configuration.
+
+## Work still required before publication
+- Add the correct blue-blazer original as the homepage hero asset.
+- Add the separate brown-blazer original as the Founder-column asset.
+- Verify the white-apron, red, pink, grey, purple and section 6–9 images individually.
+- Replace any reused or composite images where they violate the approved mapping.
+- Confirm the service cards appear in the exact nine-section order above.
+- Check mobile layout, links, WhatsApp and email actions, accessibility text, image loading and page content.
+- Review the Netlify Deploy Preview visually and confirm all assets load.
+- Only after the owner explicitly approves the final preview may the draft be merged/published.
+
+## Safety / publication rule
+This document and PR are a handoff checklist, not publication approval. Do not merge PR #2, change the production branch, or publish until the owner explicitly approves the verified final version.
