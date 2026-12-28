@@ -53,7 +53,7 @@ No swapping, reordering, collages, or unintended photo reuse. Use separate indiv
 ## Work still required before publication
 - Add the correct blue-blazer original as the homepage hero asset.
 - Add the separate brown-blazer original as the Founder-column asset.
-- Verify the white-apron, red, pink, grey, purple and section 6–9 images individually.
+- Verify every doctor image in sections 1–9 individually for a visible white apron/coat and UK HEALTHCARE INDIA PRIVATE LIMITED-branded background; do not treat previous outfit-colour labels as clothing requirements.
 - Replace any reused or composite images where they violate the approved mapping.
 - Confirm the service cards appear in the exact nine-section order above.
 - Check mobile layout, links, WhatsApp and email actions, accessibility text, image loading and page content.
