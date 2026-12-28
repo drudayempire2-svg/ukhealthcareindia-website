@@ -26,10 +26,10 @@ Updated: 28 December 2026
 
 ## Exact service order and image mapping
 1. General Medicine — owner's white-apron portrait.
-2. Psychology & Counselling — owner's portrait + red-outfit female doctor.
-3. Student & Family Support — owner's portrait + pink-outfit doctor.
-4. Hair & Skin Care — grey-outfit doctor.
-5. Weight Management — purple-outfit doctor.
+2. Psychology & Counselling — owner's portrait + designated female doctor reference (white apron/coat required).
+3. Student & Family Support — owner's portrait + designated female doctor reference (white apron/coat required).
+4. Hair & Skin Care — designated female doctor reference (white apron/coat required).
+5. Weight Management — designated female doctor reference (white apron/coat required).
 6. Sexual Health & Wellness — distinct young North Indian male/female doctor pair.
 7. Home Healthcare Visits — separate male/female doctor pair, different from section 6.
 8. Preventive Healthcare — its own female doctor portrait.
