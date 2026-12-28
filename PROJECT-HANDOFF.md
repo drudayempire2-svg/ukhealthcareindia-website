@@ -17,6 +17,13 @@ Updated: 28 December 2026
 - Keep these as two different image files. Never swap, duplicate or reuse one portrait for both positions.
 - Preserve the owner's natural face and appearance.
 
+## Mandatory visual standard for every doctor photograph
+- Every doctor/clinician shown in any of the nine service sections must wear a clean WHITE APRON / WHITE DOCTOR'S COAT.
+- Every doctor/clinician portrait must have a professional background visibly branded for UK HEALTHCARE INDIA PRIVATE LIMITED (use the correct company name/logo; do not use unrelated clinic/hospital branding).
+- Apply this standard to every individual in doctor pairs as well as single-doctor portraits, including sections 1–9.
+- Use separate individual portraits, not collages. Keep faces natural and do not imply AI-generated clinicians are actual employees or verified staff; illustrative images must be labelled appropriately.
+- The owner's blue-blazer homepage hero and separate brown-blazer Founder-column portraits are executive/founder portraits, not doctor-section portraits, and must remain as two distinct original photos.
+
 ## Exact service order and image mapping
 1. General Medicine — owner's white-apron portrait.
 2. Psychology & Counselling — owner's portrait + red-outfit female doctor.
@@ -28,7 +35,7 @@ Updated: 28 December 2026
 8. Preventive Healthcare — its own female doctor portrait.
 9. Teleconsultation — its own female doctor portrait, different from section 8.
 
-No swapping, reordering, collages, or unintended photo reuse. Use separate individual image files. AI-generated clinician portraits are illustrative only and must not be represented as actual employees, clinical staff or testimonials.
+No swapping, reordering, collages, or unintended photo reuse. Use separate individual image files. Every doctor in every service image must wear a white apron and appear against a UK HEALTHCARE INDIA PRIVATE LIMITED-branded background. AI-generated clinician portraits are illustrative only and must not be represented as actual employees, clinical staff or testimonials.
 
 ## Repository and deployment
 - Repository: https://github.com/drudayempire2-svg/ukhealthcareindia-website
@@ -65,3 +72,7 @@ The current draft HTML was checked against the owner's latest instructions:
 - The female image reference is reused between Sexual Health & Wellness and Preventive Healthcare; these sections require separate distinct female portraits.
 - Existing image references must be inspected individually; filenames and alt text alone do not prove that an image is correct.
 - Do not use composite promotional artwork or collages as substitutes for individual clinician portraits.
+
+
+## Latest owner instruction (28 December 2026)
+Every doctor must be shown wearing a white apron/white coat, with a professional UK HEALTHCARE INDIA PRIVATE LIMITED-branded background. This applies to all nine service sections, including every person in the male/female pairs. Do not use doctor images with non-white clothing or unrelated/unbranded backgrounds. Keep the founder's blue-blazer hero and separate brown-blazer Founder-column portraits as specified above.
