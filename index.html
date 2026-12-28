@@ -165,6 +165,19 @@ button,.btn,.cta{min-height:44px}
 .service-placeholder.emblem-panel>small{font-size:10px;letter-spacing:.24em;color:#d7bd8b}
 .service-placeholder.emblem-panel>em{font-style:normal;font-size:11px;letter-spacing:.16em;color:#e5edf6;text-transform:uppercase}
 @media(max-width:520px){.service-placeholder.emblem-panel .company-emblem{width:70px;height:70px;font-size:30px}}
+
+/* Founder section readability and portrait rendering */
+.founder{gap:16px}
+.founder img{width:min(100%,520px);max-width:520px;height:auto;object-fit:contain;image-rendering:auto}
+.founder h4{font-size:clamp(30px,4.5vw,38px);line-height:1.2;font-weight:500;margin:6px 0 2px}
+.founder .tag{display:block;font-size:clamp(14px,2.1vw,17px);line-height:1.55;letter-spacing:.12em;font-weight:700}
+@media(max-width:520px){
+ .founder{gap:18px;padding-top:30px}
+ .founder img{width:min(100%,400px);max-width:400px}
+ .founder h4{font-size:clamp(30px,8vw,36px);line-height:1.2}
+ .founder .tag{font-size:15px;letter-spacing:.1em;line-height:1.55}
+}
+
 </style></head>
 <body>
 <div class="top">ONLINE APPOINTMENTS &amp; HOME VISITS AT PATIENT-REQUESTED ADDRESSES IN SEVEN SERVICE AREAS</div>
