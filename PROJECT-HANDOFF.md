@@ -35,7 +35,7 @@ No swapping, reordering, collages, or unintended photo reuse. Use separate indiv
 - Working branch: fix/founder-photo-2026-12-28
 - Draft PR: https://github.com/drudayempire2-svg/ukhealthcareindia-website/pull/2
 - Netlify project: ukhealthcareindia-website
-- Netlify Agent credits shown by owner on 28 Dec 2026: 3 remaining. Avoid spending these credits.
+- Netlify Agent credits corrected by owner on 28 Dec 2026: 2 remaining. Avoid spending these credits.
 - Current draft PR is open, marked Draft, and unmerged.
 - Production must remain unchanged until the owner gives explicit final approval.
 
@@ -55,3 +55,13 @@ No swapping, reordering, collages, or unintended photo reuse. Use separate indiv
 
 ## Safety / publication rule
 This document and PR are a handoff checklist, not publication approval. Do not merge PR #2, change the production branch, or publish until the owner explicitly approves the verified final version.
+
+
+## Latest source audit (28 December 2026)
+The current draft HTML was checked against the owner's latest instructions:
+- The hero image reference still points to the brown-blazer portrait; it must be changed to the distinct blue-blazer original.
+- The Founder column currently references the brown-blazer portrait; retain it there only after verifying it is the correct separate original.
+- The male image reference is reused between Sexual Health & Wellness and Home Healthcare Visits; these sections require separate distinct male portraits.
+- The female image reference is reused between Sexual Health & Wellness and Preventive Healthcare; these sections require separate distinct female portraits.
+- Existing image references must be inspected individually; filenames and alt text alone do not prove that an image is correct.
+- Do not use composite promotional artwork or collages as substitutes for individual clinician portraits.
