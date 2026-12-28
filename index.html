@@ -93,6 +93,62 @@
 .service>.service-pair{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0!important}
 .service>.service-pair img{width:100%!important;height:100%!important;min-width:0!important;object-fit:contain!important;object-position:center!important;background:#f3f5f8!important;padding:8px!important;box-sizing:border-box!important}
 @media(max-width:520px){.service>.service-photo,.service>.service-placeholder,.service>.service-pair{height:230px!important;min-height:230px!important;max-height:230px!important}}
+
+/* Cross-device accessibility and responsive finishing pass */
+html,body{max-width:100%;overflow-x:hidden}
+img,video,iframe{max-width:100%}
+.wrap{width:min(1160px,calc(100% - clamp(24px,5vw,64px)))}
+a,button{touch-action:manipulation}
+a:focus-visible,button:focus-visible,.menu-toggle:focus-visible{outline:3px solid #c9aa70;outline-offset:4px;border-radius:3px}
+button,.btn,.cta{min-height:44px}
+.grid,.doctor-grid,.whygrid,.faqgrid,.steps,.cities{min-width:0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.doctor-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+@media(min-width:801px) and (max-width:1100px){
+ .hero-layout{grid-template-columns:minmax(200px,30%) minmax(0,1fr);gap:28px}
+ .links{gap:12px;font-size:12px}
+ .nav>.cta{padding:11px 13px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .whygrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:800px){
+ .wrap{width:calc(100% - 32px)}
+ .hero-layout,.aboutgrid{min-width:0}
+ .hero-layout>*{min-width:0}
+ .contactbox{flex-wrap:wrap}
+ .cities{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:520px){
+ .wrap{width:calc(100% - 28px)}
+ .grid,.doctor-grid,.whygrid,.faqgrid,.steps{grid-template-columns:minmax(0,1fr)}
+ .cities{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero h1{font-size:clamp(34px,10vw,43px)}
+ .hero p{font-size:16px}
+ .contactbox h2{font-size:clamp(27px,8vw,34px)}
+ .service,.doctor-card,.faqitem,.whycard{min-width:0}
+}
+@media(min-width:1600px){
+ .wrap{width:min(1380px,calc(100% - 8vw))}
+ body{font-size:18px;line-height:1.7}
+ .nav{height:90px}
+ .links{gap:28px;font-size:15px}
+ .hero-layout{grid-template-columns:minmax(300px,420px) minmax(0,1fr);gap:64px}
+ .hero .inner{padding:104px 0}
+ .hero h1{font-size:clamp(64px,4.2vw,88px)}
+ .hero p{font-size:20px}
+ section{padding:clamp(80px,6vw,110px) 0}
+ .service>img,.service-pair,.doctor-card>img{height:340px;min-height:340px;max-height:340px}
+ .service-pair img{height:100%;min-height:0;max-height:none}
+ .service .copy,.doctor-card .copy{padding:28px}
+ .service h3,.doctor-card h3{font-size:27px}
+ .service p,.doctor-card p{font-size:16px}
+ .btn,.cta{padding:15px 22px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style></head>
 <body>
 <div class="top">ONLINE APPOINTMENTS &amp; HOME VISITS AT PATIENT-REQUESTED ADDRESSES IN SEVEN SERVICE AREAS</div>
