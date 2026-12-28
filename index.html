@@ -31,6 +31,34 @@
 .service p{font-size:14px;line-height:1.8;color:#536174}
 .doctor-card img{height:300px;min-height:300px;max-height:300px;object-fit:contain;padding:12px;background:#f4f6f8}
 @media(max-width:520px){.service>img,.service-pair{height:250px;min-height:250px;max-height:250px}.service-pair img{height:250px;min-height:250px;max-height:250px;padding:8px}.doctor-card img{height:250px;min-height:250px;max-height:250px}.service .copy{padding:20px}}
+
+/* Final mobile-first layout overrides: one image standard across all clinician cards */
+.service{display:flex;flex-direction:column;min-width:0;height:100%}
+.service>img,.service-pair,.doctor-card>img{width:100%;height:280px;min-height:280px;max-height:280px;aspect-ratio:4/3;box-sizing:border-box;overflow:hidden;background:#f3f5f7;border-bottom:1px solid #e3e8ee}
+.service>img,.doctor-card>img{display:block;object-fit:contain;object-position:center;padding:12px}
+.service-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.service-pair img{display:block;width:100%;height:100%;min-width:0;min-height:0;max-height:none;object-fit:contain;object-position:center;padding:10px;box-sizing:border-box;background:#f3f5f7}
+.service-pair img+img{border-left:1px solid #e3e8ee}
+.service .copy{flex:1;padding:24px}
+.service .illustration{margin-top:auto;line-height:1.5}
+.doctor-card{display:flex;flex-direction:column;min-width:0;height:100%}
+.doctor-card .copy{flex:1}
+@media(max-width:800px){
+ .nav{gap:8px}
+ .brand{flex:1 1 auto;min-width:0;gap:7px}
+ .brand>span:last-child{min-width:0}
+ .brand b{white-space:normal;font-size:clamp(10px,2.2vw,13px);line-height:1.15;letter-spacing:0;overflow-wrap:anywhere}
+ .brand small{font-size:7px;letter-spacing:.06em;white-space:normal;line-height:1.2}
+ .seal{width:36px;height:36px;flex:0 0 36px;font-size:17px}
+ .menu-toggle{flex:0 0 38px;width:38px;height:38px}
+ .nav>.cta{padding:10px 9px;font-size:11px;white-space:nowrap}
+}
+@media(max-width:520px){
+ .service>img,.service-pair,.doctor-card>img{height:230px;min-height:230px;max-height:230px}
+ .service-pair img{height:100%;padding:8px}
+ .service .copy{padding:19px}
+ .doctor-card .copy{padding:18px}
+}
 </style></head>
 <body>
 <div class="top">ONLINE APPOINTMENTS &amp; HOME VISITS AT PATIENT-REQUESTED ADDRESSES IN SEVEN SERVICE AREAS</div>
