@@ -30,8 +30,8 @@ Updated: 28 December 2026
 3. Student & Family Support — owner's portrait + designated female doctor reference (white apron/coat required).
 4. Hair & Skin Care — designated female doctor reference (white apron/coat required).
 5. Weight Management — designated female doctor reference (white apron/coat required).
-6. Sexual Health & Wellness — distinct young North Indian male/female doctor pair.
-7. Home Healthcare Visits — separate male/female doctor pair, different from section 6.
+6. Sexual Health & Wellness — a newly AI-created pair of young North Indian male and female doctors. These must be newly created original AI faces, NOT the owner's supplied photographs or any faces supplied by the owner. Both doctors must wear white aprons/coats and appear against a professional UK HEALTHCARE INDIA PRIVATE LIMITED-branded background. Use two separate individual portraits, not a collage.
+7. Home Healthcare Visits — a separate male/female doctor pair, different people and images from section 6; both wear white aprons/coats and appear against a professional UK HEALTHCARE INDIA PRIVATE LIMITED-branded background.
 8. Preventive Healthcare — its own female doctor portrait.
 9. Teleconsultation — its own female doctor portrait, different from section 8.
 
@@ -76,3 +76,7 @@ The current draft HTML was checked against the owner's latest instructions:
 
 ## Latest owner instruction (28 December 2026)
 Every doctor must be visibly wearing a white apron/white coat, with a professional background visibly branded UK HEALTHCARE INDIA PRIVATE LIMITED. This applies to all nine service sections and every person in every male/female pair. Any earlier red, pink, grey or purple outfit labels identify the previously selected portrait references only; they do NOT override the white-apron rule. The doctor’s visible outer garment must be white. Do not use doctor images with non-white outer garments or unrelated/unbranded backgrounds. Keep the founder's blue-blazer hero and separate brown-blazer Founder-column portraits unchanged; these are executive portraits, not doctor-section images.
+
+
+Specific owner clarification — Sexual Health & Wellness
+The male and female doctors for this section must be newly created by AI as young North Indian doctors with entirely original AI-generated faces. Do NOT use the owner's face, any face from the owner's supplied photographs, or reuse faces from other sections. Create two separate individual portraits (not a collage). Both must wear white aprons/coats and have a professional UK HEALTHCARE INDIA PRIVATE LIMITED-branded background. This is a specific exception to sections that intentionally use the owner's supplied portrait.
