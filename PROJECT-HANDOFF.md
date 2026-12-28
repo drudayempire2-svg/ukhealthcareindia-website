@@ -80,3 +80,7 @@ Every doctor must be visibly wearing a white apron/white coat, with a profession
 
 Specific owner clarification — Sexual Health & Wellness
 The male and female doctors for this section must be newly created by AI as young North Indian doctors with entirely original AI-generated faces. Do NOT use the owner's face, any face from the owner's supplied photographs, or reuse faces from other sections. Create two separate individual portraits (not a collage). Both must wear white aprons/coats and have a professional UK HEALTHCARE INDIA PRIVATE LIMITED-branded background. This is a specific exception to sections that intentionally use the owner's supplied portrait.
+
+
+Natural-face quality requirement — AI-created Sexual Health & Wellness doctors
+Although the two Sexual Health & Wellness doctor portraits must be AI-created with original faces, both faces must look natural, realistic and human, not artificial, plastic, overly airbrushed, cartoonish or visibly AI-generated. Use believable facial anatomy, natural skin texture, realistic expressions and professional photographic lighting. Preserve this natural-looking standard while keeping both doctors as distinct young North Indian adults in white aprons/coats with UK HEALTHCARE INDIA PRIVATE LIMITED-branded backgrounds. Do not use the owner's supplied face or any supplied person's face.
