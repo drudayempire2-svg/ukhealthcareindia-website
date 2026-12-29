@@ -213,6 +213,19 @@ button,.btn,.cta{min-height:44px}
  #services .grid>.service>.service-pair{height:230px;min-height:230px;max-height:230px}
  #services .grid>.service>.service-pair>img{height:230px;min-height:230px;max-height:230px;padding:8px}
 }
+
+/* Matched doctor portrait presentation: equal frame size and neutral clinic-style surround */
+.team-gallery{align-items:stretch}
+.team-gallery figure{display:flex;flex-direction:column;min-width:0;height:100%;background:#f5f7fa}
+.team-gallery figure img{
+  display:block;width:100%;height:240px;min-height:240px;max-height:240px;
+  aspect-ratio:4/5;object-fit:cover;object-position:center center;
+  background:#f5f7fa;padding:0;box-sizing:border-box
+}
+.team-gallery figure figcaption{flex:1;background:#f5f7fa}
+@media(max-width:520px){
+  .team-gallery figure img{height:210px;min-height:210px;max-height:210px}
+}
 </style></head>
 <body>
 <div class="top">ONLINE APPOINTMENTS &amp; HOME VISITS AT PATIENT-REQUESTED ADDRESSES IN SEVEN SERVICE AREAS</div>
@@ -273,31 +286,3 @@ button,.btn,.cta{min-height:44px}
 </script>
 <footer><div class="wrap foot"><div><b>UK HEALTHCARE INDIA PRIVATE LIMITED</b><br>Your Health. Our Priority.</div><div>© 2026 UK HEALTHCARE INDIA PRIVATE LIMITED. All rights reserved.</div></div></footer>
 </body></html>
-/* 2026-12 visual consistency pass: equal clinician image frames */
-.team-gallery img,.doctor-card>img,.service>img,.service-pair img{
-  width:100%;height:280px;min-height:280px;max-height:280px;
-  object-fit:contain;object-position:center center;
-  background:#f5f7fa;padding:10px;box-sizing:border-box;display:block;
-}
-.service-pair{height:280px;min-height:280px;max-height:280px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:hidden;background:#f5f7fa}
-.service-pair img{height:100%;min-height:0;max-height:none;min-width:0}
-.team-gallery{align-items:stretch}
-.team-gallery figure{min-width:0}
-.team-gallery figure img{height:240px;min-height:240px;max-height:240px}
-@media(max-width:520px){
- .team-gallery img,.doctor-card>img,.service>img,.service-pair{height:230px;min-height:230px;max-height:230px}
- .service-pair img{height:100%;min-height:0;max-height:none}
- .team-gallery figure img{height:210px;min-height:210px;max-height:210px}
-}
-
-/* Clinician portrait consistency: uniform dimensions across all doctor sections */
-.team-gallery img,.doctor-card img,.service img.service-photo{
-  width:100%;height:280px;min-height:280px;max-height:280px;
-  object-fit:contain;object-position:center;background:#f5f7fa;
-  padding:10px;box-sizing:border-box;display:block;
-}
-@media(max-width:520px){
- .team-gallery img,.doctor-card img,.service img.service-photo{
-  height:230px;min-height:230px;max-height:230px;
- }
-}
