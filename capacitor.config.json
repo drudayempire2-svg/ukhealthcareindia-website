@@ -1,0 +1,9 @@
+{
+  "appId": "in.ukhealthcareindia.app",
+  "appName": "UK Healthcare India",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
